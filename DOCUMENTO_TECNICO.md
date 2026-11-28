@@ -118,4 +118,42 @@ El proyecto se administra con Git. Se recomienda trabajar con una rama `main` es
 ## 10\. Conclusiones
 
 La arquitectura propuesta divide la gestión académica en dos servicios especializados, cada uno con API REST y persistencia independiente. La organización por capas facilita el mantenimiento y las pruebas automatizadas permiten verificar respuestas esenciales de los endpoints. La evidencia final debe completarse con capturas de ejecución, resultados de pruebas y enlaces al repositorio GitHub del equipo.
+## Microservicio de Cursos
 
+### Descripción
+Este microservicio permite administrar la información de los cursos académicos de la Universidad Tecnológica XYZ mediante una API REST independiente.
+
+### Tecnologías
+- Node.js
+- Express
+- MySQL
+- Jest
+- Supertest
+
+### Base de datos
+Nombre: cursos_db
+
+Tabla: cursos
+
+Campos:
+- id: identificador único.
+- codigo: código del curso.
+- nombre: nombre del curso.
+- creditos: cantidad de créditos académicos.
+- docente: nombre del docente responsable.
+
+### Endpoints REST
+
+| Método | Endpoint | Descripción |
+|---|---|---|
+| GET | /api/cursos | Listar cursos |
+| GET | /api/cursos/:id | Consultar curso |
+| POST | /api/cursos | Registrar curso |
+| PUT | /api/cursos/:id | Actualizar curso |
+| DELETE | /api/cursos/:id | Eliminar curso |
+
+### Puerto
+3002
+
+### Pruebas
+Se utiliza Jest y Supertest para verificar las operaciones de la API mediante pruebas automatizadas.
