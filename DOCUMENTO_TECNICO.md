@@ -157,3 +157,34 @@ Campos:
 
 ### Pruebas
 Se utiliza Jest y Supertest para verificar las operaciones de la API mediante pruebas automatizadas.
+## Estrategia y resultados de pruebas automatizadas
+
+### Herramientas utilizadas
+- Jest: framework para ejecutar pruebas automatizadas.
+- Supertest: herramienta para realizar solicitudes HTTP y verificar las respuestas de la API.
+
+### Resultados del microservicio de estudiantes
+Archivo: tests/api.test.js
+
+- GET lista los registros: PASS.
+- GET por ID devuelve 404 si no existe: PASS.
+- POST valida campos obligatorios: PASS.
+
+Resultado: 3 pruebas aprobadas.
+
+### Resultados del microservicio de cursos
+Archivo: tests/api.test.js
+
+- GET lista los registros: PASS.
+- GET por ID devuelve 404 si no existe: PASS.
+- POST valida campos obligatorios: PASS.
+
+Resultado: 3 pruebas aprobadas.
+
+### Resumen general
+- Microservicios evaluados: 2.
+- Pruebas ejecutadas: 6.
+- Pruebas aprobadas: 6.
+- Pruebas fallidas: 0.
+
+Las pruebas verifican el comportamiento de las rutas y validaciones de las API. Se utilizan simulaciones de la capa de modelos, por lo que no representan pruebas de integración directa con MySQL.
