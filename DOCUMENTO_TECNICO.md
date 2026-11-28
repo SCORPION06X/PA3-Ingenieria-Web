@@ -2,11 +2,6 @@
 
 ## Plataforma web para la gestión académica de estudiantes y cursos
 
-**Curso:** Ingeniería Web  
-**Producto académico:** PA3 – Proyecto (Parte I)  
-**Integrantes:** \[Completar nombres de los tres integrantes]  
-**Docente:** \[Completar]  
-**Fecha:** \[Completar]
 
 ## 1\. Introducción
 
